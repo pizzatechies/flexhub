@@ -47,7 +47,7 @@ def page(name, title, desc, body):
 <footer>
   <div class="wrap">
     <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="" style="width:34px;height:34px"><span class="gold-text" style="font-size:16px">TENANTFLEX</span></a>
-    <nav><a href="index.html#how">How it works</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="demo.html">Live demo</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a><a href="{WA}" target="_blank" rel="noopener">WhatsApp +254 747 354 677</a><a href="{EMAIL}">info@pizzatechnologies.co.ke</a></nav>
+    <nav><a href="index.html#how">How it works</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="demo.html">Live demo</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a><a href="{WA}" target="_blank" rel="noopener">WhatsApp +254 184 585 411</a><a href="{EMAIL}">info@pizzatechnologies.co.ke</a></nav>
     <nav class="legal-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="data-processing.html">Data Processing Terms</a><a href="delete-account.html">Delete your account</a></nav>
     <div>© <span id="year">2026</span> TenantFlex · by Pizza Technologies</div>
   </div>
@@ -57,9 +57,9 @@ def page(name, title, desc, body):
 </html>
 '''
 
-WA = 'https://wa.me/254747354677?text=' + 'Hello%20Pizza%20Technologies%2C%20I%27d%20like%20to%20get%20TenantFlex%20for%20my%20complex.'
+WA = 'https://wa.me/254184585411?text=' + 'Hello%20Pizza%20Technologies%2C%20I%27d%20like%20to%20get%20TenantFlex%20for%20my%20complex.'
 EMAIL = 'mailto:info@pizzatechnologies.co.ke?subject=TenantFlex%20enquiry'
-contact_btns = lambda center=False: f'<div class="btns"{" style=\"justify-content:center\"" if center else ""}><a class="btn gold" href="{WA}" target="_blank" rel="noopener">{I("whatsapp")} WhatsApp +254 747 354 677</a><a class="btn outline" href="{EMAIL}">{I("mail")} info@pizzatechnologies.co.ke</a></div>'
+contact_btns = lambda center=False: f'<div class="btns"{" style=\"justify-content:center\"" if center else ""}><a class="btn gold" href="{WA}" target="_blank" rel="noopener">{I("whatsapp")} WhatsApp +254 184 585 411</a><a class="btn outline" href="{EMAIL}">{I("mail")} info@pizzatechnologies.co.ke</a></div>'
 # ---- Subscription rates paid by complex management (KES). Change prices here only.
 PLANS = [
   dict(name='Starter', units='Up to 20 units', monthly=5000, annual=50000, featured=False,
@@ -457,7 +457,7 @@ contact = f'''
     <div class="dl-grid">
       <a class="dl featured reveal" href="{WA}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
         <div class="dl-head"><div class="card-ic">{I('whatsapp')}</div><div><h3>WhatsApp</h3><span class="muted">Fastest way to reach us</span></div></div>
-        <div class="contact-big gold-text">+254 747 354 677</div>
+        <div class="contact-big gold-text">+254 184 585 411</div>
         <span class="btn gold">{I('whatsapp')} Chat on WhatsApp</span>
       </a>
       <a class="dl reveal" href="{EMAIL}" style="text-decoration:none;color:inherit">
@@ -481,7 +481,7 @@ contact = f'''
   </div>
 </section>
 '''
-open('contact.html','w').write(page('contact.html', 'Contact · TenantFlex', 'Contact Pizza Technologies on WhatsApp (+254 747 354 677) or email (info@pizzatechnologies.co.ke) to get TenantFlex for your complex.', contact))
+open('contact.html','w').write(page('contact.html', 'Contact · TenantFlex', 'Contact Pizza Technologies on WhatsApp (+254 184 585 411) or email (info@pizzatechnologies.co.ke) to get TenantFlex for your complex.', contact))
 
 pricing = f'''
 <section class="page-head" style="padding-bottom:0"><div class="wrap"></div></section>
@@ -496,7 +496,7 @@ pricing = f'''
       <details><summary>What if we have more units than our plan allows?</summary><p>Move up to the next plan at any time. Enterprise has no unit limit and covers several complexes.</p></details>
       <details><summary>Are payment-provider fees included?</summary><p>No. M-Pesa, Airtel Money, T-Kash and card transaction fees are charged by the provider under your merchant account. Bank transfers and cash have no TenantFlex fees.</p></details>
       <details><summary>Are SMS and USSD included?</summary><p>The SMS &amp; USSD features are included in every plan. The messages and USSD sessions themselves are billed by Africa's Talking to your complex's own Africa's Talking account, at their rates.</p></details>
-      <details><summary>How do we subscribe?</summary><p>Choose a plan and message us on WhatsApp (+254 747 354 677) or email info@pizzatechnologies.co.ke. We'll set up your complex and send the invoice.</p></details>
+      <details><summary>How do we subscribe?</summary><p>Choose a plan and message us on WhatsApp (+254 184 585 411) or email info@pizzatechnologies.co.ke. We'll set up your complex and send the invoice.</p></details>
     </div>
   </div>
 </section>
@@ -539,7 +539,7 @@ demo_page = f'''
         <span class="btn gold">{I('dashboard')} Open the management demo</span>
       </a>
     </div>
-    <p class="muted plan-note reveal">Like what you see? <a href="contact.html">Contact us</a> on WhatsApp +254 747 354 677 to get TenantFlex for your complex.</p>
+    <p class="muted plan-note reveal">Like what you see? <a href="contact.html">Contact us</a> on WhatsApp +254 184 585 411 to get TenantFlex for your complex.</p>
   </div>
 </section>
 '''
