@@ -1,6 +1,6 @@
 # Legal pages for the TenantFlex website. Plain HTML fragments; page chrome comes from mksite.py.
 EFFECTIVE = '29 October 2026'
-EMAIL = 'info@pizzatechnologies.co.ke'
+EMAIL = 'pizzatechnologies254@gmail.com'
 WA = '+254 184 585 411'
 CONTACT = f'<a href="mailto:{EMAIL}">{EMAIL}</a> or WhatsApp <a href="https://wa.me/254184585411" target="_blank" rel="noopener">{WA}</a>'
 
